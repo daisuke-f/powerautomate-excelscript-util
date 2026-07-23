@@ -1,0 +1,16 @@
+{
+  "name": "powerautomate-excelscript-util",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node ./tools/convert-to-osts.mjs ./src/*.ts ./dist",
+    "convert": "npm run build"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3"
+  }
+}
